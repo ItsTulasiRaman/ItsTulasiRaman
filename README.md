@@ -1,4 +1,4 @@
-<img src="./assets/signal.svg" width="100%" alt="Tulasi Raman — AI engineer in Bengaluru, India">
+<img src="./assets/signal.svg" width="100%" alt="Tulasi Raman — AI Engineer in Bengaluru, India">
 
 <p><img align="right" src="https://komarev.com/ghpvc/?username=itstulasiraman&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">👋 Hi, I’m Tulasi! I’m curious about what it takes to run AI models in real time.</p>
 
